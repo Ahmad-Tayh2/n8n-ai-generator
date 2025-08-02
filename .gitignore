@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# General
+.DS_Store
+*.log
+*.tmp
+
+*.venv/
+
+*.docs.n8n.io/
